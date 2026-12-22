@@ -145,7 +145,7 @@ Testing checkpoints:
 
 **✅ ACCOMPLISHED IN THIS SESSION:**
 1. ✅ **Environment Configuration**: YouTube API key configured via Supabase CLI:
-   - `npx supabase secrets set YOUTUBE_API_KEY=AIzaSyDqDJ3MjOriKrl-EqfXEsZgHYp7F2X15_M` ✅
+   - `npx supabase secrets set YOUTUBE_API_KEY=your_key` ✅
    - Supabase CLI updated to latest version (v2.47.2) ✅
 2. ✅ **YouTube Data API v3 Integration**: **FULLY IMPLEMENTED AND WORKING**:
    - Real metadata extraction: titles, descriptions, creators, view counts, thumbnails, upload dates ✅
